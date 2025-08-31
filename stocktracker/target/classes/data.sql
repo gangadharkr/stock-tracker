@@ -1,0 +1,6 @@
+--DELETE FROM stock;
+--INSERT INTO stock (symbol, name, price) VALUES ('AAPL', 'Apple Inc.', 175.50);
+--INSERT INTO stock (symbol, name, price) VALUES ('TSLA', 'Tesla Inc.', 220.10);
+--INSERT INTO stock (symbol, name, price) VALUES ('GOOGL', 'Alphabet Inc.', 135.75);
+--INSERT INTO stock (symbol, name, price) VALUES ('AMZN', 'Amazon.com Inc.', 140.20);
+--INSERT INTO stock (symbol, name, price) VALUES ('MSFT', 'Microsoft Corp.', 310.80);
